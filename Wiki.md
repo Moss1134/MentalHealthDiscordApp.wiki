@@ -36,6 +36,9 @@ The output will look something like this: <br>
 ### /listening <br>
 Adds the user to the active listening list! Once someone requests for a listener someone at random will be chosen from this list.
 
+### /leave <br>
+Removes active listener from the list.
+
 ### /reach <br>
 Reaches out to a Listener if one is found, creates a channel only the Listener, Member, and mods have access to!
 You can use /done once you are finished in order to delete the channel and roles to keep everything clean!
