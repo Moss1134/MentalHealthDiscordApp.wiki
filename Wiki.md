@@ -7,6 +7,9 @@
 
 ## Commands
 
+### /help <br>
+Brings you to the wiki page!
+
 ### /introduce <br>
 Creates a prefab introduction for you! <br>
 > Name [Text] - Enter your name <br>
@@ -30,3 +33,12 @@ The output will look something like this: <br>
 - A little note about me: <br>
 [Other]
 
+### /listening <br>
+Adds the user to the active listening list! Once someone requests for a listener someone at random will be chosen from this list.
+
+### /reach <br>
+Reaches out to a Listener if one is found, creates a channel only the Listener, Member, and mods have access to!
+You can use /done once you are finished in order to delete the channel and roles to keep everything clean!
+
+### /close <br>
+Closes a Chatroom once either a Member or Listener uses the command.
