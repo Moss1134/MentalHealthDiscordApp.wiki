@@ -1,44 +1,47 @@
-# Discord Heal Club Discord Bot
-![banner](https://github.com/Moss1134/MentalHealthDiscordApp/assets/136703437/5d159c7f-9b2a-4d0b-90f8-e6cec2ecb9a0)
+# Welcome to the DHH Python Bot wiki!
+<p> Here you will find all the information about commands, and how things work around the DHH Server. </p>
 
-## What is DHH?
-<p>
-DHH stands for Discord Heal Hub, the name of our discord server! DHH is a place where people can talk to others about topics that are weighing them down.
-</p>
-<br>
-<p>
-DHH is seperated into Two major parts:
-</p>
+![banner](https://github.com/Moss1134/MentalHealthDiscordApp/assets/136703437/8baf81a1-d3df-4003-8ce6-2fb96c8b316e)
 
-### Front-End
+***
 
-<p>On the front end we have the DHH Discord server! Of which the perma-link to join is; https://discord.gg/KdcnQhXf2H</p> <br>
+## Commands
 
-> The current progress is not alot but we have the outlaying structure for the server ready! <br>
-> This is going to require much more work, however! <br>
-> I am currently the only one working on the front-end but I am looking for someone to take over the front-end entirely! <br>
+### /help <br>
+Brings you to the wiki page!
 
-### Back-End
+### /introduce <br>
+Creates a prefab introduction for you! <br>
+> Name [Text] - Enter your name <br>
+> Age [Number] - Enter your age <br>
+> Pronouns [Text] - Enter your pronouns <br>
+> Region [Text] - Enter your Region/Continent <br>
+> Triggers [Text] - Triggers you may have <br>
+> Hobbies [Text] - Some hobbies you may have <br>
+> Other [Text] - You can write anything here! <br>
 
-<p>The back end is represented in our Python bot!</p>
+You are required to fill out all fields in order for this to work <br>
+The output will look something like this: <br>
 
-> I currently have the outlaying structure for the main part of DHH to slowly grow from <br>
-> This is at the early stages of development so don't expect too much! <br>
-> Unforunately the discord bot is running on my hardware currently so it's online time may vary or be very unstable. <br>
+--@[Your Discord Username]--
+- My name is [Name]
+- I am [Age] years old
+- I use [Pronouns]
+- I live in [Region]
+- When talking to me please refrain from [Triggers]
+- I enjoy: [Hobbies]
+- A little note about me: <br>
+[Other]
 
-## Running DHH Bot
-> For this you can clone the GitHub and change the token varaible in the config file to the Token for your bot. <br>
-> I am more then happy for anyone to take my code and run with it as this is comepletely open-source! <br>
+### /listening <br>
+Adds the user to the active listening list! Once someone requests for a listener someone at random will be chosen from this list.
 
-# The Goal With DHH Bot
+### /leave <br>
+Removes active listener from the list.
 
-> The plan is to have a system where a user can sign up either as a Listener, or a Member for a time period. <br>
-> Members can make a request to connect to a Listner and the following will happen: <br>
->   1. A new channel will be created
->   2. The Member and a Randomly picked Active Listener will be given access to this channel
->   3. The Member and Listener can talk about things
->   4. The Member or Listener can end the conversaion using a command
->   5. That channel will be deleted along with all of the messages in that channel
-> This is what I hope to acheive at the end of this all. <br>
+### /reach <br>
+Reaches out to a Listener if one is found, creates a channel only the Listener, Member, and mods have access to!
+You can use /done once you are finished in order to delete the channel and roles to keep everything clean!
 
-- if you have any questions or just want to chat about the DHH Bot, or if you would like to inquire about joining the mod team, please reach out to me on Discord; marcia1134 is my username.
+### /close <br>
+Closes a Chatroom once either a Member or Listener uses the command.
